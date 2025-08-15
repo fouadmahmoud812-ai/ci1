@@ -1,0 +1,117 @@
+.page1{
+ color: black; 
+text-align: center;
+margin-top: 150;
+font-size: 3vw;
+}
+
+
+fieldset {
+background-color: rgb(55, 156, 238);
+ }
+ 
+
+ .my-IMG {
+float: left;
+}
+
+.page2 {
+color: black;
+font-size: 3vw;
+text-align: center;
+}
+
+.page2_con{
+color: black; 
+font-size: 1.7vw ;
+text-align: right;
+
+}
+
+
+.hr{
+    height: 1px;
+background-color: black;
+}
+
+
+.page3{
+    color: black;
+}
+
+.p31{
+    text-align: center;
+    font-size: 3vw;
+}
+
+.p32{
+
+font-size: 1.5vw ;
+text-align: left;
+
+}
+
+.p33{
+    display: flex;
+justify-content: space-between;
+font-size: 1.5vw ;
+text-align: left;
+
+}
+
+.p34{
+color: black; 
+font-size: 1.5vw ;
+text-align: left;
+
+}
+
+.p32_ar{
+font-size: 1.5vw ;
+text-align: right;
+
+}
+
+
+.p33_ar{
+        display: flex;
+justify-content: space-between;
+font-size: 1.5vw ;
+text-align: right;
+}
+
+
+.p34_ar{
+color: black; 
+font-size: 1.5vw ;
+text-align: right;
+
+}
+
+
+table {
+    color: black; 
+    width: calc(100% - 80px); /* عشان تحسب الهوامش */
+    border-collapse: collapse;
+    table-layout: auto; /* أو fixed لو عايز أعمدة ثابتة */
+}
+
+
+.table-container {
+    position: relative;
+    overflow-x: auto; /* سكرول أفقي لو الجدول عريض */
+}
+.p41{
+    text-align: left;
+    font-size: 1.5vw;
+    
+}
+
+
+.p41_ar{
+     color: black; 
+font-size: 1.5vw ;
+text-align: right;
+
+}
+
